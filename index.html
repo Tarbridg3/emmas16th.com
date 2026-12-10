@@ -4,19 +4,19 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Emma Allen's Sweet 16 Masquerade</title>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Cinzel+Decorative:wght@400;700&family=Cinzel:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Cinzel+Decorative:wght@400;700&family=Cinzel:wght@400;600&family=Poiret+One&display=swap" rel="stylesheet">
 <style>
   :root {
-    --gold: #ffd700;
-    --gold-light: #ffe866;
-    --gold-dark: #c9a800;
-    --bg: #0d0018;
-    --deep: #180030;
-    --magenta: #ff2d78;
-    --violet: #b44fff;
-    --teal: #00e5c8;
-    --cream: #fff8f0;
-    --card-bg: rgba(30,0,60,0.85);
+    --gold: #ffffff;
+    --gold-light: #ffffff;
+    --gold-dark: #b0b0b0;
+    --bg: #000000;
+    --deep: #0a0a0a;
+    --magenta: #e6e6e6;
+    --violet: #9a9a9a;
+    --teal: #cccccc;
+    --cream: #f5f5f5;
+    --card-bg: rgba(18,18,18,0.85);
   }
 
   * { margin:0; padding:0; box-sizing:border-box; }
@@ -47,18 +47,18 @@
     display:flex; flex-direction:column; align-items:center; justify-content:center;
     text-align:center; padding:60px 20px;
     z-index:1;
-    background: radial-gradient(ellipse at 30% 20%, #3a006a 0%, #0d0018 55%),
-                radial-gradient(ellipse at 80% 80%, #1a003a 0%, transparent 60%);
+    background: radial-gradient(ellipse at 30% 20%, #2b2b2b 0%, #000000 55%),
+                radial-gradient(ellipse at 80% 80%, #141414 0%, transparent 60%);
   }
   .hero::after {
     content:''; position:absolute; inset:0; pointer-events:none;
-    background: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23ffd700' fill-opacity='0.03'%3E%3Cpath d='M40 0l2 38 38 2-38 2-2 38-2-38L0 40l38-2z'/%3E%3C/g%3E%3C/svg%3E");
+    background: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M40 0l2 38 38 2-38 2-2 38-2-38L0 40l38-2z'/%3E%3C/g%3E%3C/svg%3E");
   }
 
   .mask-deco {
     font-size:90px; margin-bottom:8px;
     animation: float 4s ease-in-out infinite;
-    filter: drop-shadow(0 0 30px rgba(255,45,120,0.7)) drop-shadow(0 0 60px rgba(180,79,255,0.4));
+    filter: drop-shadow(0 0 30px rgba(255,255,255,0.7)) drop-shadow(0 0 60px rgba(255,255,255,0.4));
   }
   @keyframes float {
     0%,100%{ transform:translateY(0) rotate(-4deg); }
@@ -73,7 +73,7 @@
   .hero-title {
     font-family:'Cinzel Decorative',cursive; font-size:clamp(26px,6.5vw,76px);
     font-weight:700; line-height:1.1;
-    background:linear-gradient(135deg, var(--gold-light) 0%, var(--gold) 45%, #ff9d00 100%);
+    background:linear-gradient(135deg, var(--gold-light) 0%, var(--gold) 45%, #cfcfcf 100%);
     -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text;
     opacity:0; animation:fadeUp 1s 0.55s forwards;
   }
@@ -84,11 +84,11 @@
     opacity:0; animation:fadeUp 1s 0.8s forwards;
   }
   .hero-number {
-    font-family:'Cinzel Decorative',cursive; font-size:clamp(55px,14vw,150px);
+    font-family:'Poiret One',cursive; font-size:clamp(70px,16vw,180px);
     font-weight:700; line-height:0.9;
-    background:linear-gradient(180deg, var(--magenta) 0%, var(--violet) 60%, #5500cc 100%);
+    background:linear-gradient(180deg, var(--magenta) 0%, var(--violet) 60%, #6e6e6e 100%);
     -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text;
-    filter: drop-shadow(0 0 40px rgba(255,45,120,0.5));
+    filter: drop-shadow(0 0 40px rgba(255,255,255,0.5));
     opacity:0; animation:fadeUp 1s 1s forwards;
   }
   .hero-divider {
@@ -140,9 +140,9 @@
   }
   .fancy-rule::before,.fancy-rule::after {
     content:''; flex:1; height:1px;
-    background:linear-gradient(90deg,transparent,rgba(255,215,0,0.55));
+    background:linear-gradient(90deg,transparent,rgba(255,255,255,0.55));
   }
-  .fancy-rule::after { background:linear-gradient(90deg,rgba(255,215,0,0.55),transparent); }
+  .fancy-rule::after { background:linear-gradient(90deg,rgba(255,255,255,0.55),transparent); }
   .fancy-rule span { color:var(--gold); font-size:20px; }
 
   /* ── CARDS ── */
@@ -151,46 +151,46 @@
     margin-bottom:52px;
   }
   .card {
-    border:1px solid rgba(255,215,0,0.22); background:var(--card-bg);
+    border:1px solid rgba(255,255,255,0.22); background:var(--card-bg);
     padding:30px 22px; text-align:center; position:relative; overflow:hidden;
     transition:border-color 0.3s,transform 0.3s,box-shadow 0.3s;
   }
   .card::before {
     content:''; position:absolute; inset:0;
-    background:radial-gradient(circle at 50% -10%,rgba(255,215,0,0.07),transparent 65%);
+    background:radial-gradient(circle at 50% -10%,rgba(255,255,255,0.07),transparent 65%);
   }
-  .card:hover { border-color:var(--gold); transform:translateY(-5px); box-shadow:0 8px 40px rgba(255,215,0,0.15); }
+  .card:hover { border-color:var(--gold); transform:translateY(-5px); box-shadow:0 8px 40px rgba(255,255,255,0.15); }
   .card-icon { font-size:38px; margin-bottom:13px; }
   .card-label { font-family:'Cinzel',serif; font-size:11px; letter-spacing:0.4em; color:var(--gold); text-transform:uppercase; margin-bottom:8px; }
   .card-body { font-size:18px; font-weight:300; color:var(--cream); line-height:1.5; }
 
   /* ── MENU ── */
   .menu-box {
-    background:linear-gradient(135deg,rgba(30,0,60,0.7),rgba(50,0,40,0.6));
-    border:1px solid rgba(255,215,0,0.2); padding:48px 38px; text-align:center;
+    background:linear-gradient(135deg,rgba(18,18,18,0.7),rgba(28,28,28,0.6));
+    border:1px solid rgba(255,255,255,0.2); padding:48px 38px; text-align:center;
   }
   .menu-items { display:flex; gap:56px; justify-content:center; flex-wrap:wrap; margin-top:30px; }
   .mi { text-align:center; }
   .mi-emoji { font-size:54px; display:block; margin-bottom:12px; animation:float 3.5s ease-in-out infinite; }
   .mi:last-child .mi-emoji { animation-delay:-1.8s; }
   .mi-name { font-family:'Cinzel Decorative',cursive; font-size:18px; color:var(--gold-light); margin-bottom:7px; }
-  .mi-desc { font-size:16px; color:rgba(255,248,240,0.65); font-style:italic; max-width:175px; }
+  .mi-desc { font-size:16px; color:rgba(245,245,245,0.65); font-style:italic; max-width:175px; }
 
   /* ── RSVP FORM ── */
   .rsvp-box {
-    background:linear-gradient(155deg,rgba(13,0,24,0.97),rgba(30,0,60,0.92));
-    border:1px solid rgba(255,215,0,0.35);
+    background:linear-gradient(155deg,rgba(0,0,0,0.97),rgba(18,18,18,0.92));
+    border:1px solid rgba(255,255,255,0.35);
     padding:60px 52px; position:relative; overflow:hidden;
   }
   .rsvp-box::before {
     content:''; position:absolute; top:-60px; right:-60px;
     width:220px; height:220px; border-radius:50%;
-    background:radial-gradient(circle,rgba(255,45,120,0.1),transparent);
+    background:radial-gradient(circle,rgba(255,255,255,0.1),transparent);
   }
   .rsvp-box::after {
     content:''; position:absolute; bottom:-60px; left:-60px;
     width:200px; height:200px; border-radius:50%;
-    background:radial-gradient(circle,rgba(180,79,255,0.1),transparent);
+    background:radial-gradient(circle,rgba(255,255,255,0.1),transparent);
   }
   @media(max-width:580px){ .rsvp-box{ padding:36px 22px; } }
 
@@ -202,28 +202,28 @@
   }
   .fg input, .fg select, .fg textarea {
     width:100%; background:rgba(255,255,255,0.06);
-    border:1px solid rgba(255,215,0,0.32); color:var(--cream);
+    border:1px solid rgba(255,255,255,0.32); color:var(--cream);
     padding:18px 22px; font-family:'Cormorant Garamond',serif; font-size:24px;
     outline:none; transition:border-color 0.3s,background 0.3s; appearance:none;
     line-height:1.3;
   }
   .fg input::placeholder, .fg textarea::placeholder {
-    color:rgba(255,248,240,0.3); font-style:italic;
+    color:rgba(245,245,245,0.3); font-style:italic;
   }
   .fg input:focus,.fg select:focus,.fg textarea:focus {
-    border-color:var(--gold); background:rgba(255,215,0,0.08);
-    box-shadow:0 0 20px rgba(255,215,0,0.1);
+    border-color:var(--gold); background:rgba(255,255,255,0.08);
+    box-shadow:0 0 20px rgba(255,255,255,0.1);
   }
-  .fg select option { background:#180030; color:var(--cream); font-size:20px; }
+  .fg select option { background:#0a0a0a; color:var(--cream); font-size:20px; }
 
   /* stepper */
-  .stepper { display:flex; align-items:stretch; border:1px solid rgba(255,215,0,0.32); }
+  .stepper { display:flex; align-items:stretch; border:1px solid rgba(255,255,255,0.32); }
   .stepper button {
-    background:rgba(255,215,0,0.1); border:none; color:var(--gold);
+    background:rgba(255,255,255,0.1); border:none; color:var(--gold);
     width:60px; font-size:28px; cursor:pointer; transition:background 0.2s;
     flex-shrink:0; font-family:inherit;
   }
-  .stepper button:hover { background:rgba(255,215,0,0.25); }
+  .stepper button:hover { background:rgba(255,255,255,0.25); }
   .stepper input {
     border:none !important; box-shadow:none !important;
     text-align:center; flex:1; background:transparent !important;
@@ -237,59 +237,59 @@
   .rsvp-radio { display:none; }
   .rsvp-radio + label {
     display:block; text-align:center; padding:22px 10px;
-    border:1px solid rgba(255,215,0,0.22); cursor:pointer;
+    border:1px solid rgba(255,255,255,0.22); cursor:pointer;
     transition:all 0.25s; font-family:'Cinzel',serif; font-size:12px;
-    letter-spacing:0.28em; text-transform:uppercase; color:rgba(255,248,240,0.5);
+    letter-spacing:0.28em; text-transform:uppercase; color:rgba(245,245,245,0.5);
   }
   .rsvp-radio + label .opt-icon { display:block; font-size:34px; margin-bottom:10px; }
   .rsvp-radio:checked + label {
-    background:rgba(255,215,0,0.14); border-color:var(--gold);
-    color:var(--gold-light); box-shadow:0 0 22px rgba(255,215,0,0.15);
+    background:rgba(255,255,255,0.14); border-color:var(--gold);
+    color:var(--gold-light); box-shadow:0 0 22px rgba(255,255,255,0.15);
   }
-  .rsvp-radio + label:hover { border-color:rgba(255,215,0,0.6); }
+  .rsvp-radio + label:hover { border-color:rgba(255,255,255,0.6); }
 
   .btn-rsvp {
     width:100%; padding:22px 40px; border:none; cursor:pointer;
-    background:linear-gradient(135deg,#c9a800,var(--gold),#ffb300,var(--gold),#c9a800);
+    background:linear-gradient(135deg,#b0b0b0,var(--gold),#d9d9d9,var(--gold),#b0b0b0);
     background-size:300% 100%; background-position:100% 0;
     font-family:'Cinzel',serif; font-size:15px; letter-spacing:0.42em;
-    text-transform:uppercase; color:#0d0018; font-weight:700;
+    text-transform:uppercase; color:#000000; font-weight:700;
     transition:background-position 0.45s,transform 0.2s,box-shadow 0.2s;
     margin-top:10px; position:relative; z-index:1;
   }
-  .btn-rsvp:hover { background-position:0 0; transform:translateY(-2px); box-shadow:0 6px 30px rgba(255,215,0,0.38); }
+  .btn-rsvp:hover { background-position:0 0; transform:translateY(-2px); box-shadow:0 6px 30px rgba(255,255,255,0.38); }
   .btn-rsvp:disabled { opacity:0.55; cursor:not-allowed; transform:none; }
 
   .form-note {
     text-align:center; margin-top:16px;
-    font-size:15px; color:rgba(255,248,240,0.38); font-style:italic;
+    font-size:15px; color:rgba(245,245,245,0.38); font-style:italic;
   }
   .form-error {
-    color:#ff6680; font-size:15px; text-align:center;
+    color:#999999; font-size:15px; text-align:center;
     margin-top:14px; font-style:italic; display:none;
   }
 
   /* ── SUCCESS ── */
   #success-msg {
     display:none; text-align:center; padding:50px 30px;
-    border:1px solid var(--gold); background:rgba(255,215,0,0.07);
+    border:1px solid var(--gold); background:rgba(255,255,255,0.07);
   }
   #success-msg .s-icon { font-size:56px; margin-bottom:18px; display:block; }
   #success-msg h3 { font-family:'Cinzel Decorative',cursive; font-size:26px; color:var(--gold-light); margin-bottom:12px; }
-  #success-msg p { font-size:20px; color:rgba(255,248,240,0.8); font-style:italic; }
+  #success-msg p { font-size:20px; color:rgba(245,245,245,0.8); font-style:italic; }
   .btn-another {
     margin-top:24px; background:transparent; border:1px solid var(--gold);
     color:var(--gold); padding:13px 34px; cursor:pointer;
     font-family:'Cinzel',serif; font-size:12px; letter-spacing:0.35em;
     text-transform:uppercase; transition:background 0.2s;
   }
-  .btn-another:hover { background:rgba(255,215,0,0.12); }
+  .btn-another:hover { background:rgba(255,255,255,0.12); }
 
   /* ── GUEST TABLE ── */
   .guests-wrap { max-width:920px; margin:0 auto; padding:10px 28px 80px; position:relative; z-index:1; }
   .guests-header {
     display:flex; align-items:center; justify-content:space-between;
-    border-bottom:1px solid rgba(255,215,0,0.25); padding-bottom:22px; margin-bottom:32px;
+    border-bottom:1px solid rgba(255,255,255,0.25); padding-bottom:22px; margin-bottom:32px;
     flex-wrap:wrap; gap:16px;
   }
   .guests-title {
@@ -302,41 +302,41 @@
     padding:6px 16px; font-family:'Cinzel',serif;
     font-size:11px; letter-spacing:0.28em; text-transform:uppercase; border:1px solid; font-weight:600;
   }
-  .sb-yes   { border-color:#00d46a; color:#00ff7f; background:rgba(0,212,106,0.1); }
-  .sb-maybe { border-color:var(--gold-dark); color:var(--gold); background:rgba(255,215,0,0.08); }
-  .sb-no    { border-color:#ff4466; color:#ff6680; background:rgba(255,68,102,0.1); }
-  .sb-total { border-color:var(--violet); color:#d08fff; background:rgba(180,79,255,0.1); }
+  .sb-yes   { border-color:#ffffff; color:#ffffff; background:rgba(255,255,255,0.1); }
+  .sb-maybe { border-color:var(--gold-dark); color:var(--gold); background:rgba(255,255,255,0.08); }
+  .sb-no    { border-color:#777777; color:#999999; background:rgba(120,120,120,0.1); }
+  .sb-total { border-color:var(--violet); color:#cccccc; background:rgba(255,255,255,0.1); }
 
   .guest-table-wrap { overflow-x:auto; }
   table.gt {
     width:100%; border-collapse:collapse; font-size:18px;
   }
-  table.gt thead tr { border-bottom:1px solid rgba(255,215,0,0.35); }
+  table.gt thead tr { border-bottom:1px solid rgba(255,255,255,0.35); }
   table.gt th {
     font-family:'Cinzel',serif; font-size:11px; letter-spacing:0.4em;
     text-transform:uppercase; color:var(--gold); padding:14px 18px; text-align:left; white-space:nowrap;
   }
-  table.gt td { padding:16px 18px; border-bottom:1px solid rgba(255,215,0,0.08); color:var(--cream); vertical-align:middle; }
+  table.gt td { padding:16px 18px; border-bottom:1px solid rgba(255,255,255,0.08); color:var(--cream); vertical-align:middle; }
   table.gt tbody tr { transition:background 0.2s; }
-  table.gt tbody tr:hover { background:rgba(255,215,0,0.04); }
+  table.gt tbody tr:hover { background:rgba(255,255,255,0.04); }
   .tbl-name { font-size:20px; font-weight:400; }
-  .tbl-rel  { font-style:italic; color:rgba(255,248,240,0.65); font-size:17px; }
+  .tbl-rel  { font-style:italic; color:rgba(245,245,245,0.65); font-size:17px; }
   .tbl-cnt  { font-family:'Cinzel',serif; font-size:15px; font-weight:600; color:var(--teal); text-align:center; }
   .tbl-status {
     display:inline-block; padding:5px 15px;
     font-family:'Cinzel',serif; font-size:10px; letter-spacing:0.28em;
     text-transform:uppercase; border:1px solid; white-space:nowrap;
   }
-  .ts-yes   { border-color:#00d46a; color:#00ff7f; background:rgba(0,212,106,0.1); }
-  .ts-maybe { border-color:var(--gold-dark); color:var(--gold); background:rgba(255,215,0,0.08); }
-  .ts-no    { border-color:#ff4466; color:#ff6680; background:rgba(255,68,102,0.1); }
-  .empty-row td { text-align:center; padding:64px 20px; color:rgba(255,248,240,0.3); font-style:italic; font-size:19px; }
+  .ts-yes   { border-color:#ffffff; color:#ffffff; background:rgba(255,255,255,0.1); }
+  .ts-maybe { border-color:var(--gold-dark); color:var(--gold); background:rgba(255,255,255,0.08); }
+  .ts-no    { border-color:#777777; color:#999999; background:rgba(120,120,120,0.1); }
+  .empty-row td { text-align:center; padding:64px 20px; color:rgba(245,245,245,0.3); font-style:italic; font-size:19px; }
 
   /* ── FOOTER ── */
   footer {
     text-align:center; padding:38px 20px;
-    border-top:1px solid rgba(255,215,0,0.12);
-    font-size:14px; color:rgba(255,248,240,0.3);
+    border-top:1px solid rgba(255,255,255,0.12);
+    font-size:14px; color:rgba(245,245,245,0.3);
     font-style:italic; z-index:1; position:relative; letter-spacing:0.1em;
   }
 </style>
@@ -356,7 +356,7 @@
   <div class="hero-details">
     <div class="hd-item">
       <span class="hd-label">Date</span>
-      <span class="hd-value">Saturday, [Month Day], 2025</span>
+      <span class="hd-value">Saturday, January 23rd, 2027</span>
     </div>
     <div class="hd-item">
       <span class="hd-label">Time</span>
@@ -395,7 +395,7 @@
   <div class="menu-box">
     <span class="sec-eyebrow">The Feast</span>
     <h3 style="font-family:'Cinzel Decorative',cursive;font-size:clamp(18px,3vw,28px);color:var(--gold-light);margin-bottom:8px;">Tonight's Indulgences</h3>
-    <p style="font-style:italic;color:rgba(255,248,240,0.55);font-size:17px;">A spread fit for a queen</p>
+    <p style="font-style:italic;color:rgba(245,245,245,0.55);font-size:17px;">A spread fit for a queen</p>
     <div class="menu-items">
       <div class="mi">
         <span class="mi-emoji">🌮</span>
@@ -507,7 +507,7 @@
 // ── Particles ──
 (function(){
   const c = document.getElementById('particles');
-  const colors = ['#ffd700','#ff2d78','#b44fff','#00e5c8','#ffe866'];
+  const colors = ['#ffffff','#e6e6e6','#9a9a9a','#cccccc','#ffffff'];
   for(let i=0;i<65;i++){
     const p = document.createElement('div');
     p.className='particle';
@@ -574,22 +574,22 @@ function buildEmailTable(list){
   const no=list.filter(r=>r.status==='No');
   const totalG=yes.reduce((s,r)=>s+(r.count||1),0)+maybe.reduce((s,r)=>s+(r.count||1),0);
   return `
-<table style="border-collapse:collapse;width:100%;font-family:Georgia,serif;background:#1a0030;color:#fff8f0;">
+<table style="border-collapse:collapse;width:100%;font-family:Georgia,serif;background:#111111;color:#f5f5f5;">
   <thead>
-    <tr style="background:#2a0050;border-bottom:2px solid #ffd700;">
-      <th style="padding:12px 14px;text-align:left;font-size:13px;letter-spacing:2px;color:#ffd700;">NAME</th>
-      <th style="padding:12px 14px;text-align:left;font-size:13px;letter-spacing:2px;color:#ffd700;">HOW THEY KNOW EMMA</th>
-      <th style="padding:12px 14px;text-align:center;font-size:13px;letter-spacing:2px;color:#ffd700;">PARTY SIZE</th>
-      <th style="padding:12px 14px;text-align:left;font-size:13px;letter-spacing:2px;color:#ffd700;">STATUS</th>
+    <tr style="background:#1e1e1e;border-bottom:2px solid #ffffff;">
+      <th style="padding:12px 14px;text-align:left;font-size:13px;letter-spacing:2px;color:#ffffff;">NAME</th>
+      <th style="padding:12px 14px;text-align:left;font-size:13px;letter-spacing:2px;color:#ffffff;">HOW THEY KNOW EMMA</th>
+      <th style="padding:12px 14px;text-align:center;font-size:13px;letter-spacing:2px;color:#ffffff;">PARTY SIZE</th>
+      <th style="padding:12px 14px;text-align:left;font-size:13px;letter-spacing:2px;color:#ffffff;">STATUS</th>
     </tr>
   </thead>
   <tbody>${rows}</tbody>
 </table>
 <p style="font-family:Georgia,serif;color:#aaa;font-size:14px;margin-top:14px;">
-  <strong style="color:#ffd700;">Attending:</strong> ${yes.length} RSVPs (${yes.reduce((s,r)=>s+(r.count||1),0)} guests) &nbsp;|&nbsp;
-  <strong style="color:#ffd700;">Maybe:</strong> ${maybe.length} (${maybe.reduce((s,r)=>s+(r.count||1),0)} guests) &nbsp;|&nbsp;
-  <strong style="color:#ffd700;">Declined:</strong> ${no.length} &nbsp;|&nbsp;
-  <strong style="color:#00e5c8;">Total guests expected:</strong> ${totalG}
+  <strong style="color:#ffffff;">Attending:</strong> ${yes.length} RSVPs (${yes.reduce((s,r)=>s+(r.count||1),0)} guests) &nbsp;|&nbsp;
+  <strong style="color:#ffffff;">Maybe:</strong> ${maybe.length} (${maybe.reduce((s,r)=>s+(r.count||1),0)} guests) &nbsp;|&nbsp;
+  <strong style="color:#ffffff;">Declined:</strong> ${no.length} &nbsp;|&nbsp;
+  <strong style="color:#cccccc;">Total guests expected:</strong> ${totalG}
 </p>`;
 }
 
@@ -616,17 +616,17 @@ async function submitRSVP(){
   // Build full guest table HTML for the email
   const tableHtml = buildEmailTable(list);
   const newRsvpHtml = `
-    <p style="font-family:Georgia,serif;font-size:17px;color:#fff8f0;">
-      <strong style="color:#ffd700;">Name:</strong> ${name}<br>
-      <strong style="color:#ffd700;">How they know Emma:</strong> ${relation}<br>
-      <strong style="color:#ffd700;">Party size:</strong> ${count}<br>
-      <strong style="color:#ffd700;">Status:</strong> ${statusEl.value}<br>
-      <strong style="color:#ffd700;">Submitted:</strong> ${new Date().toLocaleString()}
+    <p style="font-family:Georgia,serif;font-size:17px;color:#f5f5f5;">
+      <strong style="color:#ffffff;">Name:</strong> ${name}<br>
+      <strong style="color:#ffffff;">How they know Emma:</strong> ${relation}<br>
+      <strong style="color:#ffffff;">Party size:</strong> ${count}<br>
+      <strong style="color:#ffffff;">Status:</strong> ${statusEl.value}<br>
+      <strong style="color:#ffffff;">Submitted:</strong> ${new Date().toLocaleString()}
     </p>`;
 
   try {
     // ── FORMSPREE: replace YOUR_FORM_ID below ──
-    const res = await fetch('https://formspree.io/f/xkjboqnr', {
+    const res = await fetch('https://formspree.io/f/YOUR_FORM_ID', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
       body: JSON.stringify({
