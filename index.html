@@ -364,7 +364,7 @@
     </div>
     <div class="hd-item">
       <span class="hd-label">Venue</span>
-      <span class="hd-value">[Venue Name &amp; Address]</span>
+      <span class="hd-value">Concord Yacht Club<br>11600 S Northshore Dr, Knoxville, TN 37922</span>
     </div>
   </div>
   <div class="scroll-hint"><span>✦ RSVP BELOW ✦</span><span>▼</span></div>
@@ -472,7 +472,7 @@
 </div>
 
 <!-- ═══ GUEST TABLE ═══ -->
-<div class="guests-wrap">
+<div class="guests-wrap" style="display:none;">
   <div class="guests-header">
     <h2 class="guests-title">🎭 Guest List</h2>
     <div class="summary-badges">
@@ -626,12 +626,12 @@ async function submitRSVP(){
 
   try {
     // ── FORMSPREE: replace YOUR_FORM_ID below ──
-    const res = await fetch('https://formspree.io/f/xkjboqnr', {
+    const res = await fetch('https://formspree.io/f/YOUR_FORM_ID', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
       body: JSON.stringify({
         _subject: "Emma's 16th Party — New RSVP from " + name,
-        _replyto: 'ussraycraft@gmail.com',
+        _replyto: 'dtnt33@gmail.com',
         new_rsvp_html: newRsvpHtml,
         full_guest_list_html: tableHtml,
         // plain text fallback fields Formspree also sends
