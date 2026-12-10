@@ -593,7 +593,7 @@ function buildEmailTable(list){
 </p>`;
 }
 
-// ── Submit via Formspree ──
+// ── Submit to Google Apps Script ──
 async function submitRSVP(){
   const name     = document.getElementById('f-name').value.trim();
   const relation = document.getElementById('f-relation').value.trim();
@@ -608,52 +608,25 @@ async function submitRSVP(){
   if(!statusEl) { showErr('Please select your attendance status.'); return; }
 
   const entry = { name, relation, count, status: statusEl.value, ts: new Date().toISOString() };
-  const list  = load(); list.push(entry); save(list);
 
   btn.disabled = true;
   btn.textContent = '✦ Sending… ✦';
 
-  // Build full guest table HTML for the email
-  const tableHtml = buildEmailTable(list);
-  const newRsvpHtml = `
-    <p style="font-family:Georgia,serif;font-size:17px;color:#f5f5f5;">
-      <strong style="color:#ffffff;">Name:</strong> ${name}<br>
-      <strong style="color:#ffffff;">How they know Emma:</strong> ${relation}<br>
-      <strong style="color:#ffffff;">Party size:</strong> ${count}<br>
-      <strong style="color:#ffffff;">Status:</strong> ${statusEl.value}<br>
-      <strong style="color:#ffffff;">Submitted:</strong> ${new Date().toLocaleString()}
-    </p>`;
-
   try {
-    // ── FORMSPREE: replace YOUR_FORM_ID below ──
-    const res = await fetch('https://formspree.io/f/YOUR_FORM_ID', {
+    // Sends the RSVP to Google Apps Script, which adds it to the Google Sheet and emails dtnt33@gmail.com
+    await fetch('https://script.google.com/macros/s/AKfycbyc_AO7FadX7m1uHYmjEhDq9JFYYFoR5aaG01cBzyCfCDwpsUVOi6QPYP93zY2LYEqt/exec', {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      mode: 'no-cors',
+      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
       body: JSON.stringify({
-        _subject: "Emma's 16th Party — New RSVP from " + name,
-        _replyto: 'dtnt33@gmail.com',
-        new_rsvp_html: newRsvpHtml,
-        full_guest_list_html: tableHtml,
-        // plain text fallback fields Formspree also sends
         name, relation, party_size: count, status: statusEl.value,
         submitted: new Date().toLocaleString()
       })
     });
-
-    if(res.ok){
-      showSuccess(statusEl.value);
-    } else {
-      const data = await res.json();
-      // If form not yet activated, still show success locally
-      if(data.errors && data.errors[0] && data.errors[0].message.includes('form')){
-        showFormspreeSetupNote();
-      } else {
-        showSuccess(statusEl.value); // save locally even if email fails
-      }
-    }
+    const list = load(); list.push(entry); save(list);
+    showSuccess(statusEl.value);
   } catch(e) {
-    // Network error or Formspree not set up yet — save locally, show setup note
-    showFormspreeSetupNote();
+    showErr("Sorry, we couldn't send your RSVP. Please check your connection and try again.");
   }
 
   renderGuests();
@@ -673,14 +646,6 @@ function showSuccess(status){
     'No':   "You'll be missed! Emma appreciates you letting her know. 💛"
   };
   document.getElementById('success-text').textContent=msgs[status];
-  document.getElementById('rsvp-form-wrap').style.display='none';
-  document.getElementById('success-msg').style.display='block';
-}
-
-function showFormspreeSetupNote(){
-  // RSVP saved locally; show success but with setup reminder
-  document.getElementById('success-text').innerHTML=
-    'Your RSVP was saved! ⚠️ Email delivery needs Formspree setup — see instructions below.';
   document.getElementById('rsvp-form-wrap').style.display='none';
   document.getElementById('success-msg').style.display='block';
 }
